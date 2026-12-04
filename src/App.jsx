@@ -1,4 +1,4 @@
-
+import useProducts from "./hooks/useProducts";
 import { useEffect, useState } from "react";
 import { products } from "./data/products";
 import "./App.css";
@@ -72,6 +72,7 @@ function ProductCard({ product, onView }) {
 }
 
 function App() {
+  const [products, setProducts] = useProducts();
   const [slide, setSlide] = useState(0);
   const [activeCategory, setActiveCategory] = useState("All");
   const [selectedProduct, setSelectedProduct] = useState(null);

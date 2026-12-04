@@ -918,3 +918,1769 @@ img {
     transition-duration: .01ms !important;
   }
 }
+
+/* =========================================
+   TARELDOTIN — QUIET LUXURY DESIGN UPDATE
+   Existing product functionality preserved
+========================================= */
+
+:root {
+  --olive: #596344;
+  --dark-olive: #303a2b;
+  --light-olive: #e9ecdf;
+  --cream: #f5f4ed;
+  --white: #fffefa;
+  --black: #25271f;
+  --grey: #77796f;
+}
+
+/* GLOBAL FINISH */
+
+body {
+  background: var(--white);
+  color: var(--black);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--olive);
+  color: white;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.section-padding {
+  padding: 115px 8%;
+}
+
+.eyebrow {
+  font-size: 9px;
+  letter-spacing: 3.5px;
+  margin-bottom: 20px;
+}
+
+.section-heading {
+  margin-bottom: 52px;
+}
+
+.section-heading h2,
+.about-section h2 {
+  font-size: clamp(34px, 4.3vw, 58px);
+  line-height: 1.12;
+  letter-spacing: -1.8px;
+}
+
+.split-heading {
+  align-items: end;
+}
+
+/* PREMIUM NAVIGATION */
+
+.navbar {
+  height: 88px;
+  padding: 0 8%;
+  background: rgba(255, 254, 250, .96);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid #e9e8df;
+}
+
+.logo {
+  font-size: 25px;
+  letter-spacing: 3px;
+}
+
+.nav-links {
+  gap: 32px;
+}
+
+.nav-links a {
+  font-size: 9px;
+  letter-spacing: 1.8px;
+}
+
+.nav-enquiry {
+  padding: 14px 23px;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+/* EDITORIAL HERO */
+
+.hero {
+  height: min(760px, 78vw);
+  min-height: 540px;
+  background: var(--dark-olive);
+}
+
+.hero-image img {
+  object-position: center 35%;
+  filter: saturate(.83);
+}
+
+.hero-overlay {
+  background:
+    linear-gradient(90deg, rgba(25, 31, 22, .78) 0%, rgba(25, 31, 22, .38) 48%, rgba(25, 31, 22, .05) 100%);
+}
+
+.hero-content {
+  left: 10%;
+  max-width: 720px;
+}
+
+.hero-content h1 {
+  font-size: clamp(68px, 10vw, 125px);
+  line-height: .91;
+  letter-spacing: -5px;
+  margin-bottom: 28px;
+}
+
+.hero-description {
+  font-size: 13px;
+  letter-spacing: .3px;
+  line-height: 1.8;
+  margin-bottom: 32px;
+}
+
+.primary-btn {
+  padding: 18px 29px;
+  font-size: 9px;
+  letter-spacing: 1.8px;
+}
+
+.slider-controls {
+  bottom: 38px;
+  gap: 19px;
+}
+
+/* CATEGORY EDITORIAL CARDS */
+
+.categories {
+  background: var(--cream);
+}
+
+.category-grid {
+  gap: 20px;
+}
+
+.category-card {
+  height: 450px;
+  background: #e4e2d8;
+}
+
+.category-card img {
+  filter: saturate(.82);
+}
+
+.category-card:hover img {
+  transform: scale(1.045);
+}
+
+.category-overlay {
+  padding: 27px;
+  background: linear-gradient(
+    180deg,
+    transparent 40%,
+    rgba(18, 22, 16, .62) 100%
+  );
+  font-size: 10px;
+  letter-spacing: 2.2px;
+}
+
+.category-overlay span:last-child {
+  font-size: 8px;
+  letter-spacing: 1.5px;
+}
+
+/* FEATURED COLLECTION */
+
+.featured {
+  background: var(--white);
+}
+
+.text-link {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  padding-bottom: 10px;
+}
+
+.product-grid {
+  gap: 42px 20px;
+}
+
+.product-card {
+  min-width: 0;
+}
+
+.product-image {
+  height: 390px;
+  background: #f0efe8;
+}
+
+.product-image img {
+  transition: transform .8s cubic-bezier(.2, .7, .2, 1);
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.055);
+}
+
+.product-tag {
+  top: 15px;
+  left: 15px;
+  padding: 8px 11px;
+  color: var(--dark-olive);
+  font-size: 8px;
+  letter-spacing: 1.5px;
+}
+
+.quick-view {
+  padding: 17px;
+  font-size: 9px;
+  letter-spacing: 1.8px;
+}
+
+.product-info {
+  padding: 19px 0 10px;
+}
+
+.product-category {
+  font-size: 8px;
+  letter-spacing: 1.7px;
+}
+
+.product-info h3 {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: .1px;
+}
+
+.product-info strong {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.card-shop {
+  font-size: 8px;
+  letter-spacing: 1.6px;
+}
+
+/* TRENDING EDITORIAL BANNER */
+
+.trending-banner {
+  height: 540px;
+  background: var(--dark-olive);
+}
+
+.trending-banner > img {
+  filter: saturate(.75);
+}
+
+.trending-banner::after {
+  background: linear-gradient(
+    90deg,
+    rgba(25, 31, 22, .78),
+    rgba(25, 31, 22, .12)
+  );
+}
+
+.trending-content {
+  left: 10%;
+}
+
+.trending-content h2 {
+  font-size: clamp(54px, 7vw, 86px);
+  line-height: .98;
+  letter-spacing: -2px;
+}
+
+.light-btn {
+  padding: 17px 27px;
+  font-size: 9px;
+  letter-spacing: 1.7px;
+}
+
+/* SHOP SECTION */
+
+.shop-section {
+  background: var(--cream);
+}
+
+.product-count {
+  font-size: 9px;
+  letter-spacing: 1.7px;
+}
+
+.filter-buttons {
+  gap: 10px;
+  margin-bottom: 42px;
+}
+
+.filter-buttons button {
+  min-width: 75px;
+  padding: 12px 22px;
+  font-size: 10px;
+  letter-spacing: .5px;
+  border-color: #d9d9cf;
+  transition: all .25s ease;
+}
+
+.filter-buttons button.filter-active {
+  background: var(--dark-olive);
+  border-color: var(--dark-olive);
+}
+
+/* CUSTOMISATION SECTION */
+
+.custom-section {
+  background: #eeefe6;
+}
+
+.custom-section > div {
+  padding: 90px 12%;
+}
+
+.custom-section h2 {
+  font-size: clamp(48px, 6vw, 76px);
+  letter-spacing: -2px;
+}
+
+.custom-section p:not(.eyebrow) {
+  font-size: 13px;
+  line-height: 2;
+}
+
+.custom-section img {
+  filter: saturate(.82);
+}
+
+/* BRAND STORY */
+
+.about-section {
+  max-width: 1100px;
+  padding-top: 125px;
+  padding-bottom: 125px;
+}
+
+.about-section h2 {
+  color: var(--dark-olive);
+  line-height: 1.2;
+}
+
+.about-text {
+  font-size: 13px;
+  line-height: 2.1;
+}
+
+.founder-signature {
+  font-size: 25px;
+  margin-top: 45px;
+}
+
+/* FOOTER */
+
+.footer {
+  padding: 85px 8% 30px;
+  background: #303a2b;
+}
+
+.footer-top {
+  gap: 45px;
+  padding-bottom: 65px;
+}
+
+.footer-brand h2 {
+  letter-spacing: 2.5px;
+}
+
+.footer-column h4 {
+  letter-spacing: 2.2px;
+}
+
+.footer-column a {
+  font-size: 11px;
+  transition: color .25s, transform .25s;
+}
+
+.footer-column a:hover {
+  transform: translateX(3px);
+}
+
+.footer-legal {
+  padding: 28px 0;
+}
+
+/* PRODUCT DETAIL MODAL */
+
+.modal-backdrop {
+  background: rgba(17, 21, 15, .78);
+  backdrop-filter: blur(5px);
+}
+
+.product-modal {
+  max-width: 960px;
+  box-shadow: 0 25px 90px #0003;
+}
+
+.modal-image {
+  background: var(--cream);
+}
+
+.modal-details {
+  padding: 65px 42px 40px;
+}
+
+.modal-details h2 {
+  line-height: 1.2;
+}
+
+.modal-details h3 {
+  color: var(--olive);
+}
+
+.option-buttons button {
+  transition: .2s ease;
+}
+
+.option-buttons button:hover {
+  border-color: var(--olive);
+}
+
+.whatsapp-order {
+  letter-spacing: 1.5px;
+  padding: 19px 12px;
+}
+
+/* WHATSAPP BUTTON */
+
+.floating-whatsapp {
+  width: 56px;
+  height: 56px;
+  background: #536b43;
+  box-shadow: 0 7px 25px #0002;
+}
+
+/* ACCESSIBILITY */
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--olive);
+  outline-offset: 4px;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .section-padding {
+    padding: 85px 6%;
+  }
+
+  .navbar {
+    padding: 0 6%;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
+
+  .category-card {
+    height: 350px;
+  }
+
+  .product-image {
+    height: 350px;
+  }
+
+  .custom-section > div {
+    padding: 65px 9%;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .section-padding {
+    padding: 72px 5%;
+  }
+
+  .navbar {
+    height: 70px;
+    padding: 0 5%;
+  }
+
+  .logo {
+    font-size: 18px;
+    letter-spacing: 2px;
+  }
+
+  .nav-links {
+    top: 70px;
+    padding: 27px 7%;
+  }
+
+  .nav-links a {
+    font-size: 10px;
+  }
+
+  .nav-enquiry {
+    padding: 11px 13px;
+    font-size: 8px;
+  }
+
+  .hero {
+    height: 610px;
+    min-height: 510px;
+  }
+
+  .hero-image img {
+    object-position: 58% center;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(22, 28, 19, .76),
+      rgba(22, 28, 19, .24)
+    );
+  }
+
+  .hero-content {
+    left: 7%;
+    right: 6%;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(58px, 15vw, 76px);
+    letter-spacing: -3px;
+    line-height: .98;
+  }
+
+  .hero-description {
+    max-width: 290px;
+    font-size: 12px;
+  }
+
+  .slider-controls {
+    bottom: 25px;
+    right: 6%;
+  }
+
+  .section-heading {
+    margin-bottom: 32px;
+  }
+
+  .section-heading h2,
+  .about-section h2 {
+    font-size: 36px;
+    letter-spacing: -1.2px;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .category-card {
+    height: 390px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 12px;
+  }
+
+  .product-image {
+    height: auto;
+    aspect-ratio: 3 / 4;
+  }
+
+  .product-info {
+    padding: 13px 0 8px;
+    gap: 6px;
+  }
+
+  .product-info h3 {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .product-info strong {
+    font-size: 12px;
+  }
+
+  .product-category {
+    font-size: 8px;
+    margin-bottom: 5px;
+  }
+
+  .card-shop {
+    font-size: 8px;
+  }
+
+  .product-tag {
+    top: 9px;
+    left: 9px;
+    padding: 6px 8px;
+    font-size: 7px;
+  }
+
+  .trending-banner {
+    height: 430px;
+  }
+
+  .trending-content {
+    left: 7%;
+    right: 5%;
+  }
+
+  .trending-content h2 {
+    font-size: 58px;
+  }
+
+  .custom-section > div {
+    padding: 70px 7%;
+  }
+
+  .custom-section h2 {
+    font-size: 55px;
+  }
+
+  .custom-section img {
+    min-height: 320px;
+  }
+
+  .about-section {
+    padding-top: 85px;
+    padding-bottom: 85px;
+  }
+
+  .about-text {
+    font-size: 12px;
+  }
+
+  .founder-signature {
+    font-size: 22px;
+  }
+
+  .footer {
+    padding: 60px 6% 25px;
+  }
+
+  .footer-top {
+    gap: 35px 18px;
+  }
+
+  .footer-brand h2 {
+    font-size: 25px;
+  }
+
+  .footer-column a {
+    font-size: 10px;
+    overflow-wrap: anywhere;
+  }
+
+  .footer-legal {
+    font-size: 9px;
+  }
+
+  .modal-backdrop {
+    padding: 10px;
+  }
+
+  .product-modal {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-image {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 4 / 4.5;
+  }
+
+  .modal-details {
+    padding: 30px 22px;
+  }
+
+  .floating-whatsapp {
+    width: 49px;
+    height: 49px;
+    bottom: 18px;
+    right: 18px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .product-card,
+  .hero-image img,
+  .hero-content {
+    animation: none !important;
+  }
+}
+
+/* =================================
+   TARELDOTIN CATEGORY COLLECTION
+================================= */
+
+.categories {
+  padding-top: 125px;
+  padding-bottom: 125px;
+  background: #f5f4ed;
+}
+
+.categories .section-heading {
+  margin-bottom: 55px;
+}
+
+.categories .section-heading h2 {
+  font-size: clamp(38px, 5vw, 62px);
+  color: #303a2b;
+  letter-spacing: -2px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.category-card {
+  height: 490px;
+  position: relative;
+  overflow: hidden;
+  border: none;
+  background: #deded3;
+  text-align: left;
+  isolation: isolate;
+}
+
+.category-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1s cubic-bezier(.2,.7,.2,1),
+              filter .6s ease;
+  filter: saturate(.78);
+}
+
+.category-card:hover img {
+  transform: scale(1.07);
+  filter: saturate(1);
+}
+
+.category-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 13px;
+  color: #fff;
+  background: linear-gradient(
+    180deg,
+    transparent 35%,
+    rgba(20, 25, 18, .12) 55%,
+    rgba(20, 25, 18, .78) 100%
+  );
+}
+
+.category-overlay span:first-child {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(34px, 4vw, 48px);
+  font-weight: 400;
+  letter-spacing: -.8px;
+}
+
+.category-overlay span:last-child {
+  font-family: "DM Sans", sans-serif;
+  font-size: 9px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  padding-bottom: 7px;
+  border-bottom: 1px solid rgba(255,255,255,.8);
+  transition: letter-spacing .3s ease;
+}
+
+.category-card:hover .category-overlay span:last-child {
+  letter-spacing: 3px;
+}
+
+/* CATEGORY MOBILE */
+
+@media (max-width: 650px) {
+  .categories {
+    padding-top: 85px;
+    padding-bottom: 85px;
+  }
+
+  .categories .section-heading {
+    margin-bottom: 32px;
+  }
+
+  .categories .section-heading h2 {
+    font-size: 36px;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .category-card {
+    height: 420px;
+  }
+
+  .category-overlay {
+    padding: 25px;
+  }
+
+  .category-overlay span:first-child {
+    font-size: 39px;
+  }
+}
+
+/* =================================
+   TARELDOTIN FEATURED COLLECTION
+================================= */
+
+.featured {
+  padding-top: 115px;
+  padding-bottom: 120px;
+  background: #fff;
+}
+
+.featured .section-heading {
+  margin-bottom: 45px;
+}
+
+.featured .section-heading h2 {
+  font-size: clamp(38px, 5vw, 60px);
+  color: #303a2b;
+  letter-spacing: -2px;
+}
+
+.featured .text-link {
+  font-size: 10px;
+  letter-spacing: 1.8px;
+  font-weight: 600;
+  color: #596344;
+  border-bottom: 1px solid #aab09c;
+  padding-bottom: 8px;
+  transition: .3s ease;
+}
+
+.featured .text-link:hover {
+  color: #22251e;
+  border-color: #22251e;
+}
+
+.featured .product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.featured .product-card {
+  background: transparent;
+  border: none;
+  min-width: 0;
+}
+
+.featured .product-image {
+  position: relative;
+  overflow: hidden;
+  background: #f1f0e9;
+  aspect-ratio: 3 / 4;
+}
+
+.featured .product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .8s cubic-bezier(.2,.7,.2,1);
+}
+
+.featured .product-card:hover .product-image img {
+  transform: scale(1.045);
+}
+
+.featured .product-tag {
+  top: 13px;
+  left: 13px;
+  font-size: 9px;
+  letter-spacing: 1.3px;
+  padding: 8px 11px;
+  background: #596344;
+  color: #fff;
+}
+
+.featured .quick-view {
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
+  width: calc(100% - 24px);
+  padding: 13px;
+  background: rgba(255,255,255,.95);
+  color: #303a2b;
+  font-size: 9px;
+  letter-spacing: 1.7px;
+  border: none;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: .3s ease;
+}
+
+.featured .product-card:hover .quick-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.featured .product-info {
+  padding: 17px 0 10px;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.featured .product-category {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: #858779;
+  text-transform: uppercase;
+}
+
+.featured .product-info h3 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #303a2b;
+  margin-top: 6px;
+}
+
+.featured .product-info strong {
+  font-size: 13px;
+  color: #303a2b;
+  white-space: nowrap;
+}
+
+.featured .card-shop {
+  border: none;
+  border-bottom: 1px solid #d8d9cf;
+  background: transparent;
+  color: #596344;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  padding: 10px 0;
+  width: 100%;
+  text-align: left;
+}
+
+@media (max-width: 900px) {
+  .featured .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 16px;
+  }
+}
+
+@media (max-width: 650px) {
+  .featured {
+    padding-top: 80px;
+    padding-bottom: 85px;
+  }
+
+  .featured .section-heading h2 {
+    font-size: 36px;
+  }
+
+  .featured .quick-view {
+    opacity: 1;
+    transform: none;
+    font-size: 8px;
+    padding: 10px;
+  }
+
+  .featured .product-info {
+    flex-direction: column;
+    gap: 7px;
+  }
+}
+
+/* =================================
+   TARELDOTIN TRENDING CAMPAIGN
+================================= */
+
+.trending-banner {
+  position: relative;
+  min-height: 620px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  background: #303a2b;
+  isolation: isolate;
+}
+
+.trending-banner > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+  z-index: -2;
+  filter: saturate(.72);
+  transition: transform 1.2s ease;
+}
+
+.trending-banner:hover > img {
+  transform: scale(1.025);
+}
+
+.trending-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    rgba(24, 30, 21, .86) 0%,
+    rgba(24, 30, 21, .57) 42%,
+    rgba(24, 30, 21, .08) 100%
+  );
+}
+
+.trending-content {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 90px 7%;
+  color: #fff;
+}
+
+.trending-content .eyebrow {
+  color: #d9dfc9;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.trending-content h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(58px, 8vw, 100px);
+  line-height: .98;
+  font-weight: 400;
+  letter-spacing: -3px;
+  margin-bottom: 38px;
+}
+
+.trending-content .light-btn {
+  display: inline-block;
+  padding: 16px 25px;
+  background: #f5f4ed;
+  color: #303a2b;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-decoration: none;
+  transition: background .3s ease, color .3s ease;
+}
+
+.trending-content .light-btn:hover {
+  background: #596344;
+  color: #fff;
+}
+
+@media (max-width: 650px) {
+  .trending-banner {
+    min-height: 500px;
+  }
+
+  .trending-banner > img {
+    object-position: 58% center;
+  }
+
+  .trending-banner::after {
+    background: linear-gradient(
+      90deg,
+      rgba(24, 30, 21, .78),
+      rgba(24, 30, 21, .25)
+    );
+  }
+
+  .trending-content {
+    padding: 70px 25px;
+  }
+
+  .trending-content h2 {
+    font-size: 59px;
+    letter-spacing: -2px;
+  }
+}
+
+/* =================================
+   TARELDOTIN SHOP COLLECTION
+================================= */
+
+.shop-section {
+  padding-top: 120px;
+  padding-bottom: 125px;
+  background: #f8f8f3;
+}
+
+.shop-section .section-heading {
+  margin-bottom: 35px;
+}
+
+.shop-section .section-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(40px, 5vw, 62px);
+  font-weight: 400;
+  color: #303a2b;
+  letter-spacing: -2px;
+}
+
+.shop-section .product-count {
+  color: #77796f;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.filter-buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 38px;
+  flex-wrap: wrap;
+}
+
+.filter-buttons button {
+  min-width: 76px;
+  padding: 11px 19px;
+  border: 1px solid #d9dbd0;
+  border-radius: 0;
+  background: transparent;
+  color: #596344;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.filter-buttons button:hover,
+.filter-buttons button.filter-active {
+  background: #596344;
+  border-color: #596344;
+  color: #fff;
+}
+
+.shop-section .product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 35px 22px;
+}
+
+.shop-section .product-card {
+  min-width: 0;
+  background: transparent;
+  border: none;
+}
+
+.shop-section .product-image {
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: #eeeee7;
+}
+
+.shop-section .product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .8s ease;
+}
+
+.shop-section .product-card:hover .product-image img {
+  transform: scale(1.045);
+}
+
+.shop-section .product-info {
+  padding: 16px 0 10px;
+}
+
+.shop-section .product-category {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: #858779;
+}
+
+.shop-section .product-info h3 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #303a2b;
+  margin-top: 6px;
+}
+
+.shop-section .product-info strong {
+  font-size: 13px;
+  color: #303a2b;
+}
+
+.shop-section .card-shop {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #d8d9cf;
+  color: #596344;
+  width: 100%;
+  padding: 10px 0;
+  text-align: left;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+@media (max-width: 900px) {
+  .shop-section .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 16px;
+  }
+}
+
+@media (max-width: 650px) {
+  .shop-section {
+    padding-top: 85px;
+    padding-bottom: 90px;
+  }
+
+  .shop-section .section-heading h2 {
+    font-size: 36px;
+  }
+
+  .shop-section .product-info {
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .filter-buttons {
+    gap: 8px;
+    margin-bottom: 28px;
+  }
+
+  .filter-buttons button {
+    min-width: auto;
+    padding: 10px 15px;
+    font-size: 9px;
+  }
+}
+
+/* =================================
+   TARELDOTIN BRAND STORY
+================================= */
+
+.about-section {
+  position: relative;
+  padding: 130px 10%;
+  background: #e9ecdf;
+  text-align: center;
+  overflow: hidden;
+}
+
+.about-section > .eyebrow {
+  color: #697451;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 30px;
+}
+
+.about-section > h2 {
+  max-width: 850px;
+  margin: 0 auto 40px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 1.12;
+  font-weight: 400;
+  letter-spacing: -2px;
+  color: #303a2b;
+}
+
+.about-text {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.about-text p {
+  color: #666b5c;
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 17px;
+}
+
+.about-text strong {
+  color: #303a2b;
+  font-weight: 600;
+}
+
+.founder-signature {
+  margin-top: 42px;
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  font-style: italic;
+  color: #596344;
+}
+
+.founder-signature span {
+  display: block;
+  margin-top: 9px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 9px;
+  font-style: normal;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #77796f;
+}
+
+@media (max-width: 650px) {
+  .about-section {
+    padding: 90px 25px;
+  }
+
+  .about-section > h2 {
+    font-size: 39px;
+    letter-spacing: -1px;
+  }
+
+  .about-text p {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  .founder-signature {
+    font-size: 22px;
+  }
+}
+
+/* =================================
+   TARELDOTIN PREMIUM FOOTER
+================================= */
+
+.footer {
+  background: #303a2b;
+  color: #f8f8f3;
+  padding: 80px 7% 30px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr 1fr 1.3fr;
+  gap: 45px;
+  padding-bottom: 65px;
+}
+
+.footer-brand h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 34px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: #fff;
+}
+
+.footer-brand h2 span {
+  color: #bdc5a8;
+}
+
+.footer-brand p {
+  margin-top: 13px;
+  color: #c3c9b8;
+  font-size: 12px;
+  letter-spacing: .5px;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.footer-column h4 {
+  color: #c5cdae;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.footer-column a {
+  color: #e0e3d8;
+  font-size: 12px;
+  text-decoration: none;
+  transition: color .25s ease, transform .25s ease;
+}
+
+.footer-column a:hover {
+  color: #fff;
+  transform: translateX(4px);
+}
+
+.footer-legal {
+  border-top: 1px solid rgba(255,255,255,.18);
+  padding: 25px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-legal > div {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.footer-legal a {
+  color: #c3c9b8;
+  font-size: 10px;
+  text-decoration: none;
+}
+
+.footer-legal p {
+  color: #c3c9b8;
+  font-size: 10px;
+}
+
+.legal-content {
+  border-top: 1px solid rgba(255,255,255,.12);
+  padding: 22px 0 5px;
+}
+
+.legal-content h4 {
+  color: #c5cdae;
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.legal-content p {
+  max-width: 850px;
+  color: #c3c9b8;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+@media (max-width: 800px) {
+  .footer-top {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 25px;
+  }
+}
+
+@media (max-width: 500px) {
+  .footer {
+    padding: 65px 25px 25px;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+    gap: 38px 18px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-brand h2 {
+    font-size: 30px;
+  }
+
+  .footer-column a {
+    font-size: 11px;
+  }
+
+  .footer-legal {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .footer-legal > div {
+    gap: 15px;
+  }
+}
+
+/* =====================================
+   TARELDOTIN FINAL MOBILE RESPONSIVE
+===================================== */
+
+/* TABLET */
+@media (max-width: 900px) {
+  .navbar {
+    padding: 18px 4%;
+  }
+
+  .hero {
+    min-height: 650px;
+  }
+
+  .hero-content {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+
+  .category-card {
+    height: 380px;
+  }
+
+  .custom-section {
+    gap: 35px;
+  }
+
+  .custom-section img {
+    width: 48%;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+
+  /* NAVIGATION */
+  .navbar {
+    min-height: 68px;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  .menu-toggle {
+    display: block;
+    font-size: 24px;
+  }
+
+  .nav-enquiry {
+    font-size: 9px;
+    padding: 10px 12px;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 12px 22px 20px;
+    background: #f8f8f3;
+    box-shadow: 0 12px 20px rgba(0,0,0,.08);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    width: 100%;
+    padding: 15px 0;
+    border-bottom: 1px solid #e5e6dc;
+    color: #303a2b;
+  }
+
+  /* HERO */
+  .hero {
+    min-height: 610px;
+  }
+
+  .hero-image img {
+    object-position: 58% center;
+  }
+
+  .hero-content {
+    padding: 60px 25px 110px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(48px, 13vw, 70px);
+    line-height: .98;
+  }
+
+  .hero-description {
+    max-width: 280px;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .primary-btn {
+    padding: 14px 20px;
+    font-size: 9px;
+  }
+
+  .slider-controls {
+    left: 25px;
+    right: 25px;
+    bottom: 25px;
+  }
+
+  /* SECTION SPACING */
+  .section-padding {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
+  .section-heading {
+    gap: 15px;
+  }
+
+  .section-heading h2 {
+    font-size: 35px;
+    line-height: 1.15;
+  }
+
+  .split-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  /* CATEGORY */
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .category-card {
+    height: 400px;
+  }
+
+  /* PRODUCT GRID */
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 13px;
+  }
+
+  .product-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+  }
+
+  .product-info h3 {
+    font-size: 13px;
+  }
+
+  .product-info strong {
+    font-size: 13px;
+  }
+
+  .quick-view {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* CUSTOMIZATION */
+  .custom-section {
+    padding: 75px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .custom-section > div,
+  .custom-section img {
+    width: 100%;
+  }
+
+  .custom-section h2 {
+    font-size: 43px;
+  }
+
+  .custom-section img {
+    height: 360px;
+    object-fit: cover;
+  }
+
+  /* PRODUCT MODAL */
+  .modal-backdrop {
+    padding: 12px;
+    align-items: flex-start;
+    overflow-y: auto;
+  }
+
+  .product-modal {
+    width: 100%;
+    max-height: none;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    overflow: visible;
+    margin: 10px 0;
+  }
+
+  .modal-image {
+    width: 100%;
+    height: 320px;
+    min-height: 320px;
+  }
+
+  .modal-details {
+    padding: 25px 20px;
+  }
+
+  .modal-details h2 {
+    font-size: 29px;
+  }
+
+  .modal-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 5;
+  }
+
+  .option-buttons {
+    flex-wrap: wrap;
+  }
+
+  .whatsapp-order {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* FLOATING WHATSAPP */
+  .floating-whatsapp {
+    right: 18px;
+    bottom: 18px;
+    z-index: 90;
+  }
+}
+
+/* SMALL PHONES */
+@media (max-width: 380px) {
+  .logo {
+    font-size: 18px;
+  }
+
+  .hero-content h1 {
+    font-size: 46px;
+  }
+
+  .category-card {
+    height: 340px;
+  }
+
+  .product-grid {
+    gap: 22px 10px;
+  }
+
+  .modal-image {
+    height: 270px;
+    min-height: 270px;
+  }
+}
