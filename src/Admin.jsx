@@ -300,11 +300,26 @@ export default function Admin() {
   }
 
   // LOGIN SCREEN
+  
+  // LOGIN SCREEN
   if (!loggedIn) {
     return (
       <div className="admin-login">
-        <form onSubmit={handleLogin}>
-          <h2>TARELDOTIN ADMIN</h2>
+        <form onSubmit={handleLogin} className="login-box">
+
+          <a href="/" className="admin-logo">
+            TARELDOTIN<span>.</span>
+          </a>
+
+          <p className="admin-eyebrow">
+            YOUR BRAND. YOUR CONTROL.
+          </p>
+
+          <h1>Welcome back.</h1>
+
+          <p className="login-description">
+            Sign in to manage your TARELDOTIN collection.
+          </p>
 
           <label>ADMIN EMAIL</label>
           <input
@@ -323,15 +338,23 @@ export default function Admin() {
             required
           />
 
-          {loginError && <p>{loginError}</p>}
+          {loginError && (
+            <p className="login-error">{loginError}</p>
+          )}
 
-          <button type="submit">
+          <button type="submit" className="admin-primary">
             LOGIN →
           </button>
+
+          <a href="/" className="back-store">
+            ← BACK TO STORE
+          </a>
+
         </form>
       </div>
     );
   }
+
 
   // ADMIN DASHBOARD
   return (
